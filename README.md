@@ -43,7 +43,7 @@
 
 
 
-#### <img src="Image_Source/라프텔 파티 이미지.png" width="20 height="20">라프텔 파티
+#### <img src="Image_Source/라프텔 파티 이미지.png" widgth="20" height="20">라프텔 파티
 
 >- 프로젝트명    : 라프텔 파티
 >- 개발 기간     : 2026/12/01 ~ 2026/12/19
